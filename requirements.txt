@@ -1,0 +1,5 @@
+opencv-python
+numpy
+# only for --backend screen:
+mss
+pyautogui
