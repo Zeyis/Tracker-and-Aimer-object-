@@ -1,5 +1,10 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 10 (2026-12-01): Google Video
+### Closed
+- ArchiveTeam's Google Video index (5.4M videos, IA `google_video`) has **no Charlie Gears uploads**. 2,320 Gears rows were runtime-matched against every target: all other players or unrelated videos.
+- ChatGPT's "Halo3tracker reposted 2 Charlie Halo videos to Google Video": both docids exist, but they are Halo3tracker.com's **own** tutorials (~70 of them), and their runtimes don't match Charlie's (295 vs 325 s, 127 vs 142 s). Downgraded to unlikely.
+
 ## Round 9 (2026-12-01): off-YouTube sources
 ### Strongest lead: Gearsopedia had its own website
 - **www.gearsopedia.com** Wayback snapshot **2008-05-28** (11 days after Gearsopedia posted `aF46tjwQuPA`): http://web.archive.org/web/20080528003249/http://www.gearsopedia.com:80/

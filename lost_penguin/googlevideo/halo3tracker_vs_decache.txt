@@ -1,0 +1,29 @@
+decache halo lost: 28
+
+BvIYxvC8QJQ 23s Halo 3- easter egg
+   GV -2664942103905494650 629s Halo 3 Da Vinci Easter Egg  overlap=['easter', 'egg']  dt=606
+
+HHWFiVy0iFg 88s Halo 3 glitches- On top of Pelican on Rat's Nest
+   GV -7164561710543060175 188s Halo 3 Tutorial Get Out Of Rat's Nest  overlap=['nest', 'rat']  dt=100
+   GV -6917749465034664862 45s Halo 3 Rat's Nest Secret Room !!  overlap=['nest', 'rat']  dt=-43
+   GV -4481784924655355453 129s Tutorial Secret Rom Rat's Nest  overlap=['nest', 'rat']  dt=41
+
+trfoE8or0v4 324s Halo 3 - 6 Last Resort glitches
+   GV -1723784717142889253 99s Halo 3 Glitches Out Of Last Resort  overlap=['last', 'resort']  dt=-225
+   GV 2097979859667977769 267s Halo 3 Glitches - Get On Top Of Last Resort Air Vents  overlap=['last', 'resort']  dt=-57
+   GV 4229724167249562745 118s Halo 3 Tutorial - Out Of Last Resort (Forge)  overlap=['last', 'resort']  dt=-206
+   GV 6240500617948107952 295s Halo 3 Glitches - On Top Of Last Resort  overlap=['last', 'resort']  dt=-29
+
+1xAo6BErOpU 213s Halo 3 glitches- on top of cannon on The Ark PLUSER tutorial
+   GV 1933787981909533828 193s Halo 3 Tutorial Glitch In Game Ark Top Of Cannon.wmv  overlap=['ark', 'cannon', 'top']  dt=-20
+
+Pkv4g19GL-Y 126s Halo 3 glitches- super bounce on campaign
+   GV 3311755741939718367 172s Halo 3 Super Bounce Trick  overlap=['bounce', 'super']  dt=46
+
+4ClOGBVd_ZM 371s Halo 3- 7 Rat's Nest Glitches PLUSER Tutorials
+   GV -7164561710543060175 188s Halo 3 Tutorial Get Out Of Rat's Nest  overlap=['nest', 'rat']  dt=-183
+   GV -6917749465034664862 45s Halo 3 Rat's Nest Secret Room !!  overlap=['nest', 'rat']  dt=-326
+   GV -4481784924655355453 129s Tutorial Secret Rom Rat's Nest  overlap=['nest', 'rat']  dt=-242
+
+CtlfIA3Cqv8 80s Halo 3 Glitches- under blackout  PLUSER tutorial
+   GV -4172341326701617673 74s Halo 3 - Tutorial Epitaph Under Glass Floor  overlap=['under']  dt=-6
