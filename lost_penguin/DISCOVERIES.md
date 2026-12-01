@@ -1,5 +1,11 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 16 (2026-12-01): Gearsopedia's sister channel is VYSTERIUH
+- Found through the Common Crawl 2012 index (Gearsopedia channel page 2012-01-29), which led to the Gearsopedia blog (`gearsopediainfo.blogspot.com`, 16 posts). The 2009-11-08 post says Vysteriuh is their channel "for posting funny console gaming videos … every other video can't be from Doom or Cr1tikal".
+- Vysteriuh (75 uploads, all live) has **`KF4I5oqu_4A` "Cr1TiKaLs Boltok Headshot Funtage" (106 s)**, a second independent copy of the lost Boltok comedy-tage (104 s), so that recovery is confirmed. It also has `wXeQq9Wl3Ug` "Avoiding Danger By Flying" (52 s, "Submitted by Cr1TiKaL"), which is on no list.
+- No Vysteriuh copies of Funtage 1–3, the Hammerburst minitage, the Horde comedy-tage or the short GoW2 clips.
+- Gearsopedia required **download links** with submissions (FileFront early on), and posted to the forum `gearsopedia.net` "Top Plays Submissions". Those forum threads (Wayback) may hold FileFront links to Charlie's original files.
+
 ## Round 14 (2026-12-01): RECOVERIES — 6 lost Charlie videos that weren't on decache's list
 The player data in the 2012 saved watch pages lists related videos with author, title, length and views. Of 82 penguinz0 entries, **6 are deleted and missing from decache's lost index, and every one has a live copy with a matching title and length**: Time Bomb, 2nd Ricochet Torque Bow, Ricochet Torque Bow, GoW2 minitage, Boltok comedy-tage, and MW2 Throwing Knife. Details: `VERIFIED_RECOVERIES.md`. Not downloaded/hashed yet.
 

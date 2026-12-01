@@ -508,10 +508,17 @@
   "title": "Cr1TiKaL's Gears of War Boltok Headshot Montage (Comedy tage)",
   "youtube_id": "yXyltR-CDIE",
   "duration_s": 104,
-  "status": "unverified_candidate",
+  "status": "verified_complete",
   "oembed_2026_12_01": "DEAD",
   "note": "NEW TARGET: not in decache index. Found in related list of the 2012 Hammerburst minitage page (IA penguinz0-html-files). No repost found yet.",
   "candidate_reuploads": [
+   {
+    "youtube_id": "KF4I5oqu_4A",
+    "channel": "Vysteriuh (Gearsopedia's funny/backup channel)",
+    "duration_s": 106,
+    "status": "LIVE 2026-12-01",
+    "why": "title 'Cr1TiKaLs Boltok Headshot Funtage', desc '100% Host 100% Ranked', +2 s; independent of QN0kcVF369Y (103 s)"
+   },
    {
     "youtube_id": "QN0kcVF369Y",
     "channel": "Lost cr1tikal videos",
@@ -520,7 +527,8 @@
     "title": "MoistCr1tikal headshot only funtage  gears of war? (Penguinz0)",
     "why": "runtime 103s vs original 104s (-1s); title describes a headshot-only comedy/fun montage, which is what 'Boltok Headshot Montage (Comedy tage)' is; uploader didn't know the original title. Not frame-verified: the original's thumbnails are gone (i.ytimg serves the 1097-byte placeholder)."
    }
-  ]
+  ],
+  "verification": "two independent live copies: Vysteriuh KF4I5oqu_4A (titled with Cr1TiKaL, 106 s) + QN0kcVF369Y (103 s) vs original 104 s; no local file/SHA-256 yet"
  },
  {
   "row": null,
@@ -611,5 +619,22 @@
     "why": "title 'Moist cr1tikal lost mw2 throwing knife montage?', -8 s"
    }
   ]
+ },
+ {
+  "row": null,
+  "title": "Avoiding Danger By Flying (GoW2 clip submitted by Cr1TiKaL to Vysteriuh)",
+  "youtube_id": null,
+  "duration_s": 52,
+  "status": "unidentified_possible",
+  "candidate_reuploads": [
+   {
+    "youtube_id": "wXeQq9Wl3Ug",
+    "channel": "Vysteriuh",
+    "duration_s": 52,
+    "status": "LIVE 2026-12-01",
+    "why": "desc 'Submitted by Cr1TiKaL.'"
+   }
+  ],
+  "note": "Not in decache; may never have been on penguinz0."
  }
 ]
