@@ -13,6 +13,6 @@ Gearsopedia required FileFront download links with clip submissions (Round 16). 
 | page `files/23476695/Cr1tikalBG_zip` | ds_gamefront_20151101222624 | — | — | 1.26 MB zip added 2013-07-03, 0 downloads; the page says the file is missing. Not relevant (2013). |
 | page `files/25254754/penguinz_mp4` | ds_gamefront_20151112202159 | — | — | 13.58 MB added 2015-10-02; the page says the file is missing. Not relevant (2015). |
 
-## Scan result (2,055 of 2,084 CDX read; 29 being retried)
+## Scan result (2,082 of 2,084 CDX read; 27 of them use `archiveteam_gamefront_*.cdx.gz` naming; 2 failed repeatedly)
 - Gears 1/2 `User_Videos` media actually captured: only 6 files (listed above or below): Tripshotty.mpg (Aug 2008), "Gamers Domain Gears of war head Shots.wmv", "Gears Of War 2 Montage.wmv" (ToFatForMe), "I4BI 3RD MONTAGE.wmv", gearsopedia.wmv (Nov 2008) and "SH . LN 2 . T . T SM day.wmv". None is by Cr1TiKaL.
 - `/files/` pages named Gearsopedia: 12404572 (2008, above) plus about 30 from 2010–2012 (Gearsopedia Top 5 / GoW3 era, IDs 20M+). No page or file is named Cr1TiKaL, penguinz0 or MoB.
