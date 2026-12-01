@@ -1,7 +1,9 @@
 # Discoveries — Gears of War (unrecovered only)
 
 ## Round 11 (2026-12-01): 8th sniper montage, Veoh copy archived in 2024
-### Strongest lead so far
+### CLOSED (user checked the JSON)
+- The Veoh entry was an **external pointer** to YouTube `W5wdGKJLZRY` created by the `veohRSS` auto-indexer (989,884 videos). `src` is empty, so there was never a Veoh-hosted file. The Veoh Queue G ask is moot. Gained: original description "All off host No dots No set ups All ranked", tags, 282 s confirmed.
+### Original notes
 - Veoh `v16152360p4FJZB4Q` (the Oct 2008 Veoh copy of **Cr1TiKaL's 8th Gears of War sniper montage**, `W5wdGKJLZRY`, 282 s) was **still live on Veoh in Jan 2023 and on 2024-11-04**, per Wayback:
   - watch page: http://web.archive.org/web/20241104220654/https://veoh.com/watch/v16152360p4FJZB4Q
   - player JSON (holds the mp4 URL): http://web.archive.org/web/20241104220655/https://veoh.com/watch/getVideo/v16152360p4FJZB4Q

@@ -253,7 +253,7 @@
    "2008-07-01",
    "2010-12-31"
   ],
-  "status": "unverified_candidate",
+  "status": "lost",
   "youtube_id": "W5wdGKJLZRY",
   "veoh_id": "v16152360p4FJZB4Q",
   "veoh_upload_est": "2008-10-05/06",
@@ -265,8 +265,11 @@
     "http://web.archive.org/web/20241104220654/https://veoh.com/watch/v16152360p4FJZB4Q"
    ],
    "getVideo_json": "http://web.archive.org/web/20241104220655/https://veoh.com/watch/getVideo/v16152360p4FJZB4Q",
-   "note": "Both captures returned HTTP 200, so the Veoh copy was live in Jan 2023 and on 2024-11-04 (ArchiveTeam's pre-shutdown grab). The getVideo JSON holds the mp4 URL; if Wayback also has that mp4, the 8th montage is playable. Content not readable from this sandbox."
-  }
+   "note": "Both captures returned HTTP 200, so the Veoh copy was live in Jan 2023 and on 2024-11-04 (ArchiveTeam's pre-shutdown grab). The getVideo JSON holds the mp4 URL; if Wayback also has that mp4, the 8th montage is playable. Content not readable from this sandbox.",
+   "result": "CLOSED (user opened Wayback 2024-11-04 getVideo JSON): isExternalMedia=true, contentSource=YouTube.com, author=veohRSS (auto-indexer, 989,884 videos), src HQ/Regular empty. Veoh only pointed at the YouTube original; no Veoh-hosted file exists. Confirms length 04:42 / 282 s, title, description, 391 Veoh views."
+  },
+  "description_original": "All off host No dots No set ups All ranked",
+  "tags_original": "gears, war, gow, sniper, headshot"
  },
  {
   "row": 72,
