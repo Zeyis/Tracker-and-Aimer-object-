@@ -1,5 +1,17 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 9 (2026-12-01): off-YouTube sources
+### Strongest lead: Gearsopedia had its own website
+- **www.gearsopedia.com** Wayback snapshot **2008-05-28** (11 days after Gearsopedia posted `aF46tjwQuPA`): http://web.archive.org/web/20080528003249/http://www.gearsopedia.com:80/
+- **gearsopedia.net** + **forums**, July 2008: http://web.archive.org/web/20080703180649/http://www.gearsopedia.net:80/ and http://web.archive.org/web/20080703122935/http://www.gearsopedia.net:80/forums/
+- Later: gearsopedia.com 2009-07-13, 2010-02-27; gearsopedia.org 2011-07-10.
+- web.archive.org is blocked from this sandbox, so a human has to open these. Look for: a montage list naming Cr1TiKaL, embedded players (YouTube IDs or self-hosted .flv), and forum threads.
+### Closed
+- IA has no `youtube-<id>` copy of any lost Gears ID. Of 1,967 penguinz0-related tubeup items, none is on decache's lost list (all archived 2016+).
+- Reddit (Arctic Shift): no post links any lost ID.
+### Queue G
+- ArchiveTeam GameTrailers grab (`archiveteam_gametrailers`, 432 items) is access-restricted (401). Ask: "Can someone grep the GameTrailers megawarc CDXs for user-movie URLs containing cr1tikal / critikal / penguinz0 / gearsopedia?"
+
 ## Round 8 (2026-12-01)
 ### Leads
 - The deleted 5th-montage candidate `aF46tjwQuPA` had these live **sniper ranking videos** in its 2008 related list: `-S0qBB3eQ30` (paintballa13x, 3:46), `DIzKf4J3vb4` (IIF4TAL1TYII, 6:43), `wfUr1J_gtcc` (gearssnipacritic, 2:51), `14Q5H74-iK8` (GearsSniperTracker). YouTube grouped them with the montage, so they are the most likely to show Charlie clips.
