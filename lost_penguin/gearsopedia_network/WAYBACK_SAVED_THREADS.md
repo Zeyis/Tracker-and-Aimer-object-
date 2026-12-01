@@ -1,6 +1,6 @@
 # Gearsopedia forum threads saved by the Wayback Machine
 
-Found by checking every showthread.php?t=N and archive/index.php/t-N.html for N=1–4000 against archive.org/wayback/available (CDX is blocked here). 3 lookups still failed (t=2261, 2262, 2277). Archive-view (t-N.html) pages: none saved. N=4001–10349 scanned with showthread form only (stopped at time limit; 10350–12000 and 9 failures t=7365–7577 being re-run). Page contents not readable from this container (web.archive.org TLS reset) — titles unknown.
+Found by checking every showthread.php?t=N and archive/index.php/t-N.html for N=1–4000 against archive.org/wayback/available (CDX is blocked here). 3 lookups failed in pass 2 (t=2261, 2262, 2277; not re-run). Archive-view (t-N.html) pages: none saved. N=4001–12000 scanned with showthread form only. Scan complete: every lookup answered, 30 saved threads total. Page contents not readable from this container (web.archive.org TLS reset) — titles unknown.
 
 Priority: the 2008-09-02 batch (t=1513, 1519, 1531, 1537) was crawled seconds apart, i.e. from one forum list page, and t=1859 was saved 2008-09-03, the day before the f-10 archive list that shows the '5th sniper montage' threads.
 
