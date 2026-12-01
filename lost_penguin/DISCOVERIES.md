@@ -1,5 +1,11 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 13 (2026-12-01): Gearsopedia network + MLG GameRoom
+### Leads
+- Gearsopedia had a **sister channel for lighter/funny videos**. The live time-bomb repost says such videos "normally would be sent to …" (name cut off in the search snippet). Charlie's lost **Funtages, Boltok comedy-tage and Hammerburst minitage** are exactly that genre. Common Crawl lookup of the full description is running.
+- Gearsopedia ran a weekly **Top Plays** show from viewer submissions (public address GearsopediaTopPlays@gmail.com), plus "Gearsopedia Minute" and sniper tournaments, and had staff ("GoP staff").
+- **MLG GameRoom** (`gameroom.mlgpro.com`) was the 2008–09 "better quality" mirror host for Gears montages; Wayback has `/view/` pages from 2008–2010. Its IDs are not YouTube IDs, so finding Charlie there needs a title/URL listing (Wayback CDX for `gameroom.mlgpro.com/view/*`, blocked here).
+
 ## Round 12 (2026-12-01)
 ### Closed
 - Searching YouTube for Charlie's exact description text found no renamed reposts.
