@@ -1,5 +1,16 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 4 (2026-12-01)
+### Candidates (weak: runtime-only, titles unknown)
+One-hop sweep of the 11 channels whose related lists point at Charlie videos (261 uploads, `sfu_one_hop.txt`):
+- 5th montage (254 s): `aXKCWYJNv6U` BAMFtg 04-28 248 s; `d0ZMvdgonWI` maddogo12345 05-23 248 s; `klnGJp0jlpo` maddogo12345 05-24 244 s; `331xp0Jk2Ac` crackbabymilkbone89 06-19 257 s. Three reposts at exactly 248 s (Gearsopedia, BAMFtg, maddogo) is worth a look: they may be the same trimmed file.
+- 4th montage (238 s): `xxZITxWRPnU` maddogo12345 06-08 233 s.
+- 2v2 #1 (229 s): `SQaZJbILRFY` maddogo12345 04-17 222 s; `VCzMPltMoC8` crackbabymilkbone89 06-04 220 s.
+### New sources found (not yet opened: blocked here)
+critical.dad (penguinz0 recovery tracker), Lost Media Wiki page + forum threads 7933 and 12967, archive.org `creator:"penguinz0"`, YouTube @Cr1TiKal_Archive.
+### Closed
+- 2nd blindfire montage: all runtime hits in these channels predate its 2008-06-25 upload.
+
 ## Round 3 (2026-12-01)
 ### Candidates
 - Full Gearsopedia sweep (25 uploads, `sfu_gearsopedia.txt`). Two more **6th-montage runtime candidates**: `K2p0NgGM-HY` (2008-05-13, 439 s) and `hsvmyBXDRyY` (2008-05-14, 440 s), in addition to `8Q6G8mWRm_A` (450 s). Live/deleted status unknown: oEmbed is blocked here.

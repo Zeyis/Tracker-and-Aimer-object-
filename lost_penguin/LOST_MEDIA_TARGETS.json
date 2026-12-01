@@ -46,7 +46,17 @@
   ],
   "status": "lost",
   "youtube_id": "rFNx_5hc60c",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "candidate_reuploads": [
+   {
+    "youtube_id": "xxZITxWRPnU",
+    "channel": "maddogo12345",
+    "uploaded": "2008-06-08",
+    "duration_s": 233,
+    "status": "unknown (oEmbed blocked)",
+    "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
+   }
+  ]
  },
  {
   "row": 56,
@@ -72,6 +82,38 @@
     "views": 2132,
     "status": "deleted",
     "why": "repost channel; 6s shorter than original; YouTube listed it as related to Charlie 6th montage"
+   },
+   {
+    "youtube_id": "aXKCWYJNv6U",
+    "channel": "BAMFtg",
+    "uploaded": "2008-04-28",
+    "duration_s": 248,
+    "status": "unknown (oEmbed blocked)",
+    "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
+   },
+   {
+    "youtube_id": "d0ZMvdgonWI",
+    "channel": "maddogo12345",
+    "uploaded": "2008-05-23",
+    "duration_s": 248,
+    "status": "unknown (oEmbed blocked)",
+    "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
+   },
+   {
+    "youtube_id": "klnGJp0jlpo",
+    "channel": "maddogo12345",
+    "uploaded": "2008-05-24",
+    "duration_s": 244,
+    "status": "unknown (oEmbed blocked)",
+    "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
+   },
+   {
+    "youtube_id": "331xp0Jk2Ac",
+    "channel": "crackbabymilkbone89",
+    "uploaded": "2008-06-19",
+    "duration_s": 257,
+    "status": "unknown (oEmbed blocked)",
+    "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
    }
   ],
   "id_match_score": 1.0
@@ -141,7 +183,25 @@
   ],
   "status": "lost",
   "youtube_id": "Gf1xBR_PiW8",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "candidate_reuploads": [
+   {
+    "youtube_id": "SQaZJbILRFY",
+    "channel": "maddogo12345",
+    "uploaded": "2008-04-17",
+    "duration_s": 222,
+    "status": "unknown (oEmbed blocked)",
+    "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
+   },
+   {
+    "youtube_id": "VCzMPltMoC8",
+    "channel": "crackbabymilkbone89",
+    "uploaded": "2008-06-04",
+    "duration_s": 220,
+    "status": "unknown (oEmbed blocked)",
+    "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
+   }
+  ]
  },
  {
   "row": 66,
