@@ -1,5 +1,13 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 11 (2026-12-01): 8th sniper montage, Veoh copy archived in 2024
+### Strongest lead so far
+- Veoh `v16152360p4FJZB4Q` (the Oct 2008 Veoh copy of **Cr1TiKaL's 8th Gears of War sniper montage**, `W5wdGKJLZRY`, 282 s) was **still live on Veoh in Jan 2023 and on 2024-11-04**, per Wayback:
+  - watch page: http://web.archive.org/web/20241104220654/https://veoh.com/watch/v16152360p4FJZB4Q
+  - player JSON (holds the mp4 URL): http://web.archive.org/web/20241104220655/https://veoh.com/watch/getVideo/v16152360p4FJZB4Q
+- 2024-11-04 falls inside ArchiveTeam's Veoh shutdown grab, so the video file was very likely saved. The raw WARCs are restricted, but Wayback replays them publicly.
+- To do: open the JSON, copy the `src` mp4 URL, open `http://web.archive.org/web/2024/<mp4 URL>`, and download it. Verify by runtime (282 s) and the title.
+
 ## Round 10 (2026-12-01): Google Video
 ### Closed
 - ArchiveTeam's Google Video index (5.4M videos, IA `google_video`) has **no Charlie Gears uploads**. 2,320 Gears rows were runtime-matched against every target: all other players or unrelated videos.
