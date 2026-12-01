@@ -20,7 +20,17 @@ def one(r):
   if not b: return None
   try:
     t=zstandard.ZstdDecompressor().decompressobj().decompress(b).decode('utf-8','replace')
-    i=t.find('\r\n\r\n'); i=t.find('\r\n\r\n',i+4); d=json.loads(t[i+4:])['data']
+    i=t.find('\r\n\r\n'); j=t.find('\r\n\r\n',i+4); hdr=t[i:j].lower(); body=t[j+4:]
+    if 'transfer-encoding: chunked' in hdr:
+      out=''; p=0
+      while True:
+        e=body.find('\r\n',p)
+        if e<0: break
+        n=int(body[p:e].split(';')[0] or '0',16)
+        if n==0: break
+        out+=body[e+2:e+2+n]; p=e+2+n+2
+      body=out
+    d=json.loads(body)['data']
     if isinstance(d,dict): return '\t'.join(str(d.get(k,'')).replace('\t',' ').replace('\n',' ') for k in ('video_id','length','create_time','title','description'))[:600]
   except Exception: return None
 with cf.ThreadPoolExecutor(4) as ex: res=[x for x in ex.map(one,recs) if x]
