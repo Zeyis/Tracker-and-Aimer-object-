@@ -65,3 +65,4 @@ Common Crawl CC-MAIN-2023-50 copy of `videos-92/mediaitem/65-pes-2010-trailer.ht
 - Live igcent.com returns 403 for /media/ now. That sample FLV isn't in Wayback availability, and Common Crawl 2020-45/2023-14/2023-23 have no `media/com_hwdmediashare/files` keys.
 - 34 mediaitem pages are in Common Crawl 2018–2023 (IDs 29–79 and 20203–20463); none in 9400–9499.
 - The FLV paths for 9420–9428 are only in the Wayback captures of those pages (2023-05-21), which neither this container nor the web-fetch tool can read (web.archive.org blocked by policy). Next step: the user opens the Wayback URL list `web.archive.org/web/*/igcent.com/media/com_hwdmediashare/files/*` and the record pages.
+- Full Common Crawl listing (94 crawls, 2013–2023): 5,701 unique igcent.com URLs. None is a Charlie record, no record in 9400–9499, and no `media/com_hwdmediashare/files` file. The gallery index (2019–2020 captures) only shows the newest items (20458–20463, created 2013).
