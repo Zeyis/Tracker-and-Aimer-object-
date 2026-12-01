@@ -463,5 +463,42 @@
   "duration_s": 268,
   "status": "unidentified_possible",
   "note": "decache line 343, sits between Gears rows; game not confirmed"
+ },
+ {
+  "row": null,
+  "title": "Cr1TiKaL's Gears of War 2 Time Bomb Montage",
+  "youtube_id": "pV-xfbMqJhQ",
+  "duration_s": 174,
+  "upload_date": "2009-08-10",
+  "views_2012": 22459,
+  "status": "reported_recovered",
+  "oembed_2026_12_01": "DEAD",
+  "note": "Not in decache index. Found via 2012 Common Crawl page (IA penguinz0-html-files). Original deleted.",
+  "candidate_reuploads": [
+   {
+    "youtube_id": "u8FRzp6S61o",
+    "channel": "Gearsopedia",
+    "duration_s": 174,
+    "status": "LIVE 2026-12-01",
+    "why": "title 'Cr1TiKaL :: GoW 2 \"time bomb\" Montage' + exact runtime 174s"
+   },
+   {
+    "youtube_id": "PvRzsAnul6A",
+    "channel": "Nobody37",
+    "duration_s": 174,
+    "status": "LIVE",
+    "why": "community reupload titled '@penguinz0 lost video', ~2022"
+   }
+  ],
+  "verification": "title + exact runtime match (174 s); frame match not done (no download in this sandbox). Already known to the community (Nobody37 reupload ~2022)."
+ },
+ {
+  "row": null,
+  "title": "Cr1TiKaL's Gears of War Boltok Headshot Montage (Comedy tage)",
+  "youtube_id": "yXyltR-CDIE",
+  "duration_s": 104,
+  "status": "lost",
+  "oembed_2026_12_01": "DEAD",
+  "note": "NEW TARGET: not in decache index. Found in related list of the 2012 Hammerburst minitage page (IA penguinz0-html-files). No repost found yet."
  }
 ]

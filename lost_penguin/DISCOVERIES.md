@@ -1,6 +1,10 @@
 # Discoveries — Gears of War (unrecovered only)
 
 ## Round 5 (2026-12-01, full network)
+### Recoveries (title + runtime verified, not frame-verified)
+- **GoW2 Time Bomb Montage `pV-xfbMqJhQ`** (penguinz0, Aug 10 2009, 174 s, deleted, NOT in decache): Gearsopedia's live `u8FRzp6S61o` is 174 s with a matching title => complete copy. Community already had it (Nobody37 `PvRzsAnul6A`), so not a new find, but it proves Gearsopedia copies are full-length.
+### New lost target
+- **`yXyltR-CDIE` Cr1TiKaL's Gears of War Boltok Headshot Montage (Comedy tage)**, 104 s, deleted, not in decache's lost list.
 ### Dates/metadata (VERIFIED)
 - **5th sniper montage `OpUMGP5BGto`** was still live on **2012-02-29**. Source: Common Crawl watch page preserved in IA item `penguinz0-html-files` (sha256 in LOST_MEDIA_TARGETS). Uploaded Apr 3 2008, 3,941 views, soundtrack Nonpoint "Bullet with a Name" + From Autumn to Ashes "Milligram Smile" (ChatGPT claim now verified). It was deleted after Feb 2012, so 2012–2015 mirrors are possible.
 - IA `penguinz0-html-files` holds 20 such 2012 pages (incl. GoW2 Time Bomb, Hammerburst minitage, Horde, 1st/3rd GoW2 montages, Double Torque Bow, Teamwork Fail, GoW2 ending, 2009 channel page).
