@@ -1,0 +1,43 @@
+# Discoveries — Gears of War (unrecovered only)
+
+## Round 3 (2026-12-01)
+### Candidates
+- Full Gearsopedia sweep (25 uploads, `sfu_gearsopedia.txt`). Two more **6th-montage runtime candidates**: `K2p0NgGM-HY` (2008-05-13, 439 s) and `hsvmyBXDRyY` (2008-05-14, 440 s), in addition to `8Q6G8mWRm_A` (450 s). Live/deleted status unknown: oEmbed is blocked here.
+- `h7Ujhs6leNo` (Gearsopedia, 175 s) is runtime-compatible with the *recovered* 3rd GoW montage (181 s). If it is live, it is a calibration point: it would show whether Gearsopedia reposted Charlie's footage at all.
+### Closed
+- Gearsopedia `wc7hwU2QUQc`, `zmdgCRcW0cE` and `aQ-V3xWKfkg` (294–301 s) were uploaded before the 7th montage (2008-07-10), so they can't be reposts of it.
+- GitHub code search: 0 hits for all 25 Gearsopedia IDs.
+### Blocked this session
+- Wayback/CDX, YouTube oEmbed, docs.google.com, lostcharchive, netsg.cs.sfu.ca: all refused by the network proxy (curl and WebFetch).
+
+
+## Round 2: new leads
+### Deleted Gearsopedia reposts that match lost montages
+Gearsopedia was a repost channel that uploaded ~25 sniper montages from May–Jul 2008 (SFU crawl).
+| Lost video | Original | Candidate repost | Uploaded | Runtime | Status |
+|---|---|---|---|---|---|
+| **5th sniper montage** (priority) | OpUMGP5BGto, 254s, Apr 3 2008 | **aF46tjwQuPA** | 2008-05-17 | 248s (−6s) | deleted; YouTube listed it as related to Charlie's 6th montage |
+| 6th sniper montage | j1DUxB8_-QE, 454s | **8Q6G8mWRm_A** | 2008-05-29 | 450s (−4s) | deleted |
+→ Run Wayback / cache-scanner / thumbnail lookups on these two IDs as if they were Charlie originals.
+
+### Possible partial footage (live)
+- GearsSniperTracker **14Q5H74-iK8** "Top 10 Sniper List 2008" (Mar 27 2008, 2:15) — linked from the 5th-montage candidate. Watch for MoB o InsAnE o / Cr1TiKaL.
+
+### Dates now pinned (SFU crawl)
+- Jetpack tutorial: uploaded 2007-09-23 (4,115 views by Jun 2008)
+- 2nd blindfire montage: 2008-06-25
+- 7th sniper montage: 2008-07-10
+- 8th sniper montage: Veoh copy ~2008-10-05/06; Veoh ID is in ArchiveTeam's queue
+
+### Reference footage (not lost)
+- **-FoH_02Icjk** "gears of war jetpack glitch (NO Standbye or lag switch) AP", Aug 5 2007, still LIVE on penguinz0. Same glitch as the lost Jetpack tutorial: good visual reference for frame matching.
+
+### Closed
+- 3 penguinz0 IDs missing from the decache index are all live (Gears jetpack glitch, Blacksite final battle, Turok knife montage); none are lost.
+- Rows 11 (3rd GoW montage) and 76 (1st GoW2 montage) excluded as recovered, per your catalog check. Row 66 (7th) kept until the reupload is confirmed complete (original 5:06).
+
+## Round 1
+- Veoh `v16152360p4FJZB4Q` confirmed in ArchiveTeam's Veoh item queue.
+- 1.3M Veoh sitemap records: no name hits, no runtime matches.
+
+## Playable recoveries: 0

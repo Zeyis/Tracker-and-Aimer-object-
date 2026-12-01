@@ -1,0 +1,45 @@
+# 1535250 unique crawled videos
+
+## Uploader's videos (date = crawl age offset)
+yj7mvCpZyf4	2007-07-26	63s	views=462	Unknown penguinz0 video	
+Hkc1WnMoVDM	2007-07-26	28s	views=565	Unknown penguinz0 video	
+-FoH_02Icjk	2007-08-05	81s	views=13560	(not in decache index)	
+kpg-XeBAE7o	2007-09-23	84s	views=4115	Gears of war Jetpack tutorial{NO STANDBYE OR LAG SWITCH}	LOST-GEARS
+G5ZzHGQKbwk	2007-11-25	514s	views=38189	(not in decache index)	
+1xAo6BErOpU	2008-01-29	214s	views=4380	Halo 3 glitches- on top of cannon on The Ark PLUSER tutorial	
+KVz2_caylxM	2008-02-01	214s	views=10934	(not in decache index)	
+34M5MJyMKLE	2008-04-08	309s	views=824	Halo 3- 8 glitches on foundry	
+yXXkJwwpNTY	2008-04-21	210s	views=166	Unknown penguinz0 video	
+LUSLl-78QoM	2008-05-31	74s	views=162	Unknown penguinz0 video	
+_ntRIR5ugYg	2008-06-09	137s	views=166	Unknown penguinz0 video	
+g25CPr7BCwE	2008-06-25	258s	views=264	Cr1TiKaL's 2nd Gears of War blindfire montage{no snipe match	LOST-GEARS
+A_V5fPel1iw	2008-07-10	306s	views=381	Cr1TiKaL's 7th Gears of War sniper montage {All Ranked}	LOST-GEARS
+
+## Other uploaders whose related-list contains a lost Gears ID
+H4cIvMlsHuw	akatsuki0092	Nonprofits & Activism	534s	views=901	related->A_V5fPel1iw
+Ty1yHAP7v6k	darkscifer	Entertainment	314s	views=97	related->A_V5fPel1iw
+aF46tjwQuPA	Gearsopedia	Science & Technology	248s	views=2132	related->j1DUxB8_-QE
+xiyqT-kCzqo	Gearsopedia	People & Blogs	540s	views=698	related->g25CPr7BCwE
+VUyULEuNB-M	ib2dumm3	Entertainment	226s	views=135	related->g25CPr7BCwE
+ag_Jp_sS-DQ	DutchBadBoys	Entertainment	40s	views=87	related->g25CPr7BCwE
+dDa-hkTA_3s	mainminemoo	Gaming	168s	views=64	related->g25CPr7BCwE
+zFERNz_IbBc	xJohnnyRoguex	Gaming	601s	views=204	related->g25CPr7BCwE
+A5gbAr0pTqg	TeAmVaKx	Entertainment	90s	views=119	related->g25CPr7BCwE
+Hwmph7KpnfQ	arod13yo	Gaming	224s	views=52	related->g25CPr7BCwE
+hA8WcGdLvYY	ScrAPPYGriM	Entertainment	59s	views=29	related->g25CPr7BCwE
+xPr_768bcwY	J13ond	Entertainment	296s	views=76	related->g25CPr7BCwE
+A6BkRp-9aEg	clarke252	Film & Animation	236s	views=118	related->g25CPr7BCwE
+kH3_j_DrASE	xZAPRiDER20x	Gaming	505s	views=3096	related->j1DUxB8_-QE
+EqMNWvK3zEE	ourrevolution14	Gaming	81s	views=47	related->A_V5fPel1iw
+EhfX0bHQf08	maddogo12345	Film & Animation	261s	views=255	related->kpg-XeBAE7o
+a5C2Q_qJD20	BAMFtg	Film & Animation	261s	views=127	related->kpg-XeBAE7o
+uKwQI4Phdgw	GlitchesofWar	Entertainment	165s	views=2031	related->kpg-XeBAE7o
+3YN_FxFExkY	xXSN1P3R777Xx	Entertainment	157s	views=21368	related->kpg-XeBAE7o
+ddA1WxRqanI	upcomingcoyote	People & Blogs	239s	views=666	related->kpg-XeBAE7o
+75v2kf-tj_M	KINGSHACKOLA	Entertainment	194s	views=4143	related->kpg-XeBAE7o
+yogmyDBZoJY	Zacky2Wacky	Entertainment	91s	views=891	related->kpg-XeBAE7o
+x1sbgULuM8c	Hilikus619	Entertainment	14s	views=1797	related->kpg-XeBAE7o
+K1WEdL3NoAI	newyork1222	Entertainment	420s	views=4571	related->kpg-XeBAE7o
+237PinpE7p4	GGLWire	Entertainment	327s	views=7516	related->JS_GSduRjN8
+InnOCMpuxf0	iQImpressiveQuality	Entertainment	227s	views=1043	related->Gf1xBR_PiW8
+8VcudmuVDc8	AbzeurtBas	Howto & Style	164s	views=554	related->Gf1xBR_PiW8

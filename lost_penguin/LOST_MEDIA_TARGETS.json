@@ -1,0 +1,371 @@
+[
+ {
+  "row": 10,
+  "title": "Gears of war Jetpack tutorial (NO STANDBYE OR LAG SWITCH)",
+  "duration_s": 84,
+  "window": [
+   "2007-09-01",
+   "2010-12-31"
+  ],
+  "status": "reported_recovered",
+  "youtube_id": "kpg-XeBAE7o",
+  "related_live_reference": {
+   "youtube_id": "-FoH_02Icjk",
+   "title": "gears of war jetpack glitch (NO Standbye or lag switch) AP",
+   "status": "LIVE on penguinz0",
+   "uploaded": "2007-08-05",
+   "use": "visual reference for frame matching"
+  },
+  "sfu_crawl": {
+   "uploaded": "2007-09-23",
+   "views_jun2008": 4115
+  },
+  "id_match_score": 1.0,
+  "note": "Catalog lists as recovered (per user/ChatGPT, unverified here). Keep as reference."
+ },
+ {
+  "row": 11,
+  "title": "Cr1TiKaL's 3rd gears of war montage",
+  "duration_s": 181,
+  "window": [
+   "2007-09-01",
+   "2010-12-31"
+  ],
+  "status": "reported_recovered",
+  "youtube_id": "JS_GSduRjN8",
+  "note": "Marked recovered in current catalog (reported by user/ChatGPT; not verified here). Excluded from active search.",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 50,
+  "title": "Gears of war- Cr1TiKaL's 4th sniper montage",
+  "duration_s": 238,
+  "window": [
+   "2008-02-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "rFNx_5hc60c",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 56,
+  "title": "Gears of War- Cr1TiKaL's 5th sniper montage",
+  "duration_s": 254,
+  "window": [
+   "2008-04-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "OpUMGP5BGto",
+  "soundtrack": [
+   "Nonpoint - Bullet with a Name",
+   "From Autumn to Ashes - Milligram Smile"
+  ],
+  "priority": 1,
+  "candidate_reuploads": [
+   {
+    "youtube_id": "aF46tjwQuPA",
+    "channel": "Gearsopedia",
+    "uploaded": "2008-05-17",
+    "duration_s": 248,
+    "views": 2132,
+    "status": "deleted",
+    "why": "repost channel; 6s shorter than original; YouTube listed it as related to Charlie 6th montage"
+   }
+  ],
+  "id_match_score": 1.0
+ },
+ {
+  "row": 59,
+  "title": "Gears of War- Cr1TiKaL's 6th sniper montage",
+  "duration_s": 454,
+  "window": [
+   "2008-04-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "j1DUxB8_-QE",
+  "candidate_reuploads": [
+   {
+    "youtube_id": "8Q6G8mWRm_A",
+    "channel": "Gearsopedia",
+    "uploaded": "2008-05-29",
+    "duration_s": 450,
+    "views": 774,
+    "status": "deleted",
+    "why": "repost channel; 4s shorter; inside 6th-montage upload window"
+   },
+   {
+    "youtube_id": "K2p0NgGM-HY",
+    "channel": "Gearsopedia",
+    "uploaded": "2008-05-13",
+    "duration_s": 439,
+    "status": "unknown (oEmbed blocked)",
+    "why": "runtime -15s, repost channel"
+   },
+   {
+    "youtube_id": "hsvmyBXDRyY",
+    "channel": "Gearsopedia",
+    "uploaded": "2008-05-14",
+    "duration_s": 440,
+    "status": "unknown (oEmbed blocked)",
+    "why": "runtime -14s, repost channel"
+   }
+  ],
+  "id_match_score": 1.0
+ },
+ {
+  "row": 60,
+  "title": "Cr1TiKaL's 2nd Gears of War blindfire montage (no snipe match)",
+  "duration_s": 258,
+  "window": [
+   "2008-04-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "g25CPr7BCwE",
+  "sfu_crawl": {
+   "uploaded": "2008-06-25",
+   "views": 264
+  },
+  "id_match_score": 1.0
+ },
+ {
+  "row": 62,
+  "title": "Gears of War- Cr1TiKaL and GaK x ColosSus 2v2 #1",
+  "duration_s": 229,
+  "window": [
+   "2008-04-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "Gf1xBR_PiW8",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 66,
+  "title": "Cr1TiKaL's 7th Gears of War sniper montage (All Ranked)",
+  "duration_s": 306,
+  "window": [
+   "2008-07-01",
+   "2010-12-31"
+  ],
+  "status": "reupload_unverified_completeness",
+  "youtube_id": "A_V5fPel1iw",
+  "note": "A reupload is listed in the catalog; compare to original 306s runtime (SFU crawl: uploaded 2008-07-10).",
+  "sfu_crawl": {
+   "uploaded": "2008-07-10",
+   "views": 381
+  },
+  "id_match_score": 1.0
+ },
+ {
+  "row": 70,
+  "title": "Cr1TiKaL's 8th Gears of War sniper montage trailer (all ranked)",
+  "duration_s": 105,
+  "window": [
+   "2008-07-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "KYL6cltoiMg",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 71,
+  "title": "Cr1TiKaL's 8th Gears of War sniper montage (All ranked)",
+  "duration_s": 282,
+  "window": [
+   "2008-07-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "W5wdGKJLZRY",
+  "veoh_id": "v16152360p4FJZB4Q",
+  "veoh_upload_est": "2008-10-05/06",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 72,
+  "title": "Cr1TiKaL's 1st GoW montage (all ranked)",
+  "duration_s": 253,
+  "window": [
+   "2008-07-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "13mtpIO6VDo",
+  "id_match_score": 1.0,
+  "id_source": "decache video_data.txt (manual)"
+ },
+ {
+  "row": 73,
+  "title": "Gears of War 2- final boss battle and ending cutscene",
+  "duration_s": 281,
+  "window": [
+   "2008-11-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "ik8mPmIbVl0",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 75,
+  "title": "Cr1TiKaL's 1st Gears of War 2 sniper montage (no bots)",
+  "duration_s": 261,
+  "window": [
+   "2008-11-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "yxEFKOU4Jk0",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 76,
+  "title": "Cr1TiKaL's 1st Gears of War 2 Montage (No Bots)",
+  "duration_s": 234,
+  "window": [
+   "2008-12-01",
+   "2010-12-31"
+  ],
+  "status": "conflicting_catalog_entries",
+  "youtube_id": "4IFzmCzscSw",
+  "note": "Catalog has conflicting entries; keep as reference until verified.",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 77,
+  "title": "Cr1TiKaL's 2nd Gears of War 2 montage",
+  "duration_s": 256,
+  "window": [
+   "2008-11-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "_Cz2ScDhDzs",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 80,
+  "title": "Gears of War 2- Destroyed by Debris",
+  "duration_s": 37,
+  "window": [
+   "2009-02-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "0RsJ52tB3xU",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 82,
+  "title": "Cr1TiKaL's 3rd Gears of War 2 Montage",
+  "duration_s": 258,
+  "window": [
+   "2009-05-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "MouA9oOEsSc",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 86,
+  "title": "Cr1TiKaL's Gears of War Hammerburst minitage (comedy tage)",
+  "duration_s": 60,
+  "window": [
+   "2009-06-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "23uDaZNRA3A",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 87,
+  "title": "Cr1TiKaL's Gears of War 2 Horde montage (comedy tage)",
+  "duration_s": 203,
+  "window": [
+   "2009-07-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "VEmRQNMa6Gw",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 88,
+  "title": "Cr1TiKaL's Gears of War Funtage Episode 1",
+  "duration_s": 91,
+  "window": [
+   "2009-06-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "5Agr3TZ0Yh8",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 89,
+  "title": "Cr1TiKaL's Gears of War Funtage episode 2",
+  "duration_s": 98,
+  "window": [
+   "2009-06-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "Eeuz2X1C4pk",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 90,
+  "title": "Gears of War- Are these headshots",
+  "duration_s": 28,
+  "window": [
+   "2009-06-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "_0FLX0J5UCk",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 91,
+  "title": "Cr1TiKaL's Gears of War Funtage Episode 3",
+  "duration_s": 81,
+  "window": [
+   "2009-06-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "-qH00flO5o4",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 92,
+  "title": "Gears of War Craziest Double Torque Bow kill",
+  "duration_s": 32,
+  "window": [
+   "2009-08-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "2bOGtuv0JF4",
+  "id_match_score": 1.0
+ },
+ {
+  "row": 93,
+  "title": "Gears of War 2 Teamwork Fail",
+  "duration_s": 29,
+  "window": [
+   "2009-08-01",
+   "2010-12-31"
+  ],
+  "status": "lost",
+  "youtube_id": "B55v56tiyK8",
+  "id_match_score": 1.0
+ }
+]
