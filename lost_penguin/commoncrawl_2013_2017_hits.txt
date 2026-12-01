@@ -1,0 +1,25 @@
+CC-MAIN-2013-20 block fail cdx-00216.gz 413113579
+## CC-MAIN-2013-20 blocks 39 hits 0
+CC-MAIN-2013-48 block fail cdx-00228.gz 103714451
+## CC-MAIN-2013-48 blocks 40 hits 0
+CC-MAIN-2014-10 block fail cdx-00229.gz 587034885
+CC-MAIN-2014-10 block fail cdx-00229.gz 597638723
+CC-MAIN-2014-10 block fail cdx-00229.gz 605871024
+## CC-MAIN-2014-10 blocks 42 hits 0
+CC-MAIN-2014-23 block fail cdx-00219.gz 229613926
+## CC-MAIN-2014-23 blocks 43 hits 0
+CC-MAIN-2014-41 block fail cdx-00224.gz 103707614
+## CC-MAIN-2014-41 blocks 42 hits 0
+## CC-MAIN-2015-06 blocks 1 hits 0
+## CC-MAIN-2015-27 blocks 1 hits 0
+CC-MAIN-2016-07 block fail cdx-00225.gz 91065003
+CC-MAIN-2016-07 block fail cdx-00225.gz 97425544
+CC-MAIN-2016-07 block fail cdx-00225.gz 102721337
+## CC-MAIN-2016-07 blocks 43 hits 0
+CC-MAIN-2016-30 block fail cdx-00212.gz 203337645
+CC-MAIN-2016-30 block fail cdx-00212.gz 209652045
+CC-MAIN-2016-30 block fail cdx-00212.gz 219130767
+## CC-MAIN-2016-30 blocks 41 hits 0
+CC-MAIN-2017-04 block fail cdx-00174.gz 654169216
+CC-MAIN-2017-04 block fail cdx-00174.gz 662561591
+## CC-MAIN-2017-04 blocks 39 hits 0
