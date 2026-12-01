@@ -1,5 +1,15 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 6 (2026-12-01): non-English and foreign platforms
+### Closed
+- Web search in Chinese, Japanese, Russian, Spanish, Portuguese, German and French: no Charlie Gears footage anywhere outside the English tracker sites.
+- Dailymotion API: 2,576 Gears videos from 2008–2013 scanned, runtime-matched against every lost target: 0 plausible (all press/other players).
+- Niconico snapshot API: no Charlie content; the JP Gears scene was campaign playthroughs.
+### Blocked / not attempted
+- Bilibili (anti-bot), RuTube (no data), VK (needs login).
+### Lead
+- The 2008 Gears 1v1/2v2 scene around **GaK x CoLoSsUs** (Charlie's 2v2 partner) is still live: `-397xzbpxeU` (akatsuki0092, which also linked Charlie's 7th montage), `c8cAZBr_eps`, `e2vzHoX0K1k` (Cor Bry), `49v3Uif4N5Q` (MLGxRAINMANx). These uploaders are the best bet for clips of the lost 2v2 #1.
+
 ## Round 5 (2026-12-01, full network)
 ### Recoveries (title + runtime verified, not frame-verified)
 - **GoW2 Time Bomb Montage `pV-xfbMqJhQ`** (penguinz0, Aug 10 2009, 174 s, deleted, NOT in decache): Gearsopedia's live `u8FRzp6S61o` is 174 s with a matching title => complete copy. Community already had it (Nobody37 `PvRzsAnul6A`), so not a new find, but it proves Gearsopedia copies are full-length.
