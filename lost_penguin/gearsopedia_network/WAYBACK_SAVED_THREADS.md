@@ -1,6 +1,6 @@
 # Gearsopedia forum threads saved by the Wayback Machine
 
-Found by checking every showthread.php?t=N and archive/index.php/t-N.html for N=1–1931 against archive.org/wayback/available (CDX is blocked here). 12 lookups still failed (t=1013–1052 range). N≥1932 not yet scanned. Page contents not readable from this container (web.archive.org TLS reset) — titles unknown.
+Found by checking every showthread.php?t=N and archive/index.php/t-N.html for N=1–4000 against archive.org/wayback/available (CDX is blocked here). 3 lookups still failed (t=2261, 2262, 2277). Archive-view (t-N.html) pages: none saved. N>4000 scanned with showthread form only (see below). Page contents not readable from this container (web.archive.org TLS reset) — titles unknown.
 
 Priority: the 2008-09-02 batch (t=1513, 1519, 1531, 1537) was crawled seconds apart, i.e. from one forum list page, and t=1859 was saved 2008-09-03, the day before the f-10 archive list that shows the '5th sniper montage' threads.
 
@@ -29,3 +29,4 @@ Priority: the 2008-09-02 batch (t=1513, 1519, 1531, 1537) was crawled seconds ap
 | 1537 | 20080902 | http://web.archive.org/web/20080902073547/http://www.gearsopedia.net:80/forums/showthread.php?t=1537 |
 | 1692 | 20081222 | http://web.archive.org/web/20081222025440/http://www.gearsopedia.net:80/forums/showthread.php?t=1692 |
 | 1859 | 20080903 | http://web.archive.org/web/20080903234307/http://www.gearsopedia.net:80/forums/showthread.php?t=1859 |
+| 2143 | 20100211 | http://web.archive.org/web/20100211170207/http://www.gearsopedia.net:80/forums/showthread.php?t=2143 |
