@@ -143,3 +143,8 @@ Sources: uploader = SFU 2008 crawl / YouTube; commenters = 2012 Common Crawl wat
 
 ## ?  `vLFdELKUl18`  [not in targets]
 - **uploader** (1): Gearsopedia
+
+---
+## User checks (2026-12-01)
+- **CR1tic4Lsn1p3r**: commented ~2009 on the 5th sniper montage: "omg you wanna be!!!! i pawn you mate!!! come get me ha ha!!!! cr1tikal mmm... nice to know i am loved anyway!!" (a rival with a near-identical name). Channel live (`UCGPK2pqrxtHcpI2NktIeVCA`), 2 videos ~2009: `MXu3-ppZLYA` "CR1tic4L sn1p3r & SN1PER PUNISHER" (1:59), `TbXwx0Kz0ZM` "CR1tic4L sn1p3r & monsteR uH oH" (2:35). No Charlie footage; in-channel search for gears/cr1tikal returns 0; no Wayback capture.
+- **XxCrItIcAlMaSsxXyo**: commented ~mid-2011 on the 3rd GoW2 montage (praising the serious montages). Channel live (`UCy7uCc5gySklbCPsPDWM5-w`), 3 "CSY minicamp" videos ~2013. Nothing Gears-related.
