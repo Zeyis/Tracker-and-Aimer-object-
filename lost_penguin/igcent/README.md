@@ -1,0 +1,55 @@
+# IGCent (igcent.com): lead from ChatGPT, being verified
+
+Claim (relayed by the user from ChatGPT): IGCent records 9420–9428 index Charlie's lost Gears videos. ChatGPT's table:
+| IGCent record | Original video |
+|---|---|
+| 9420 | 1st GoW montage (13mtpIO6VDo) |
+| 9421 | 8th sniper montage (W5wdGKJLZRY) |
+| 9422 | 8th montage trailer (KYL6cltoiMg) |
+| 9423 | Multisnipe kill minitage (daS6-JCKnns) |
+| 9425 | 7th sniper montage (A_V5fPel1iw) |
+| 9427 | 2nd blindfire montage (g25CPr7BCwE) |
+| 9428 | 6th sniper montage (j1DUxB8_-QE) |
+
+## Verified here (2026-12-02)
+- IGCent existed: a Joomla site with an HWDMediaShare-style video gallery. URL pattern `igcent.com/videos-92/mediaitem/<N>.html`; item 16902 is a Gears 3 video "Created on 14 January 2012". The domain now shows a HostGator placeholder.
+- Wayback availability has captures for items 9416–9432: most on 2023-05-21 (the day community members saved Charlie's deleted watch pages), 9426 on 2023-11-03, 9417 and 9432 in June 2026. Page content can't be read from this container (web.archive.org TLS reset).
+- The table above has NOT been checked against page content. Gallery sites of this kind usually stored YouTube embeds (title, description, thumbnail), not the files.
+- Reddit source not verified (arctic-shift timed out); Lost Media Wiki page returns 403 to automated readers.
+- Common Crawl listing of all `com,igcent)/` URLs across 2013–2023 is running (`igcent_cc_urls.txt`, when done).
+
+## Wayback links (tap to view)
+- 9416: www.igcent.com/videos-92/mediaitem/9416.html
+http://web.archive.org/web/20230521221315/http://www.igcent.com/videos-92/mediaitem/9416.html
+- 9417: www.igcent.com/videos-92/mediaitem/9417.html
+http://web.archive.org/web/20260603155157/http://igcent.com/videos-92/mediaitem/9417.html
+- 9418: www.igcent.com/videos-92/mediaitem/9418.html
+http://web.archive.org/web/20230521221315/http://www.igcent.com/videos-92/mediaitem/9418.html
+- 9419: www.igcent.com/videos-92/mediaitem/9419.html
+http://web.archive.org/web/20230521221314/http://www.igcent.com/videos-92/mediaitem/9419.html
+- 9420: www.igcent.com/videos-92/mediaitem/9420.html
+http://web.archive.org/web/20230521221314/http://www.igcent.com/videos-92/mediaitem/9420.html
+- 9421: www.igcent.com/videos-92/mediaitem/9421.html
+http://web.archive.org/web/20230521221140/http://www.igcent.com/videos-92/mediaitem/9421.html
+- 9422: www.igcent.com/videos-92/mediaitem/9422.html
+http://web.archive.org/web/20230521221301/http://www.igcent.com/videos-92/mediaitem/9422.html
+- 9423: www.igcent.com/videos-92/mediaitem/9423.html
+http://web.archive.org/web/20230521221301/http://www.igcent.com/videos-92/mediaitem/9423.html
+- 9424: www.igcent.com/videos-92/mediaitem/9424.html
+http://web.archive.org/web/20230521221148/http://www.igcent.com/videos-92/mediaitem/9424.html
+- 9425: www.igcent.com/videos-92/mediaitem/9425.html
+http://web.archive.org/web/20230521221301/http://www.igcent.com/videos-92/mediaitem/9425.html
+- 9426: www.igcent.com/videos-92/mediaitem/9426.html
+http://web.archive.org/web/20231103225027/http://www.igcent.com/videos-92/mediaitem/9426.html
+- 9427: www.igcent.com/videos-92/mediaitem/9427.html
+http://web.archive.org/web/20230521221301/http://www.igcent.com/videos-92/mediaitem/9427.html
+- 9428: www.igcent.com/videos-92/mediaitem/9428.html
+http://web.archive.org/web/20230521221259/http://www.igcent.com/videos-92/mediaitem/9428.html
+- 9429: www.igcent.com/videos-92/mediaitem/9429.html
+http://web.archive.org/web/20230521221248/http://www.igcent.com/videos-92/mediaitem/9429.html
+- 9430: www.igcent.com/videos-92/mediaitem/9430.html
+http://web.archive.org/web/20230521221248/http://www.igcent.com/videos-92/mediaitem/9430.html
+- 9431: www.igcent.com/videos-92/mediaitem/9431.html
+http://web.archive.org/web/20230521221244/http://www.igcent.com/videos-92/mediaitem/9431.html
+- 9432: www.igcent.com/videos-92/mediaitem/9432.html
+http://web.archive.org/web/20260601235147/http://www.igcent.com/videos-92/mediaitem/9432.html
