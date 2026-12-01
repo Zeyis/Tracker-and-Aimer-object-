@@ -1,5 +1,12 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 8 (2026-12-01)
+### Leads
+- The deleted 5th-montage candidate `aF46tjwQuPA` had these live **sniper ranking videos** in its 2008 related list: `-S0qBB3eQ30` (paintballa13x, 3:46), `DIzKf4J3vb4` (IIF4TAL1TYII, 6:43), `wfUr1J_gtcc` (gearssnipacritic, 2:51), `14Q5H74-iK8` (GearsSniperTracker). YouTube grouped them with the montage, so they are the most likely to show Charlie clips.
+- More 2008 "PLAYER :: ..." repost channels: **GowMontages** (2007–08), **GearsofWarStudio** (2009, GoW2) and gearsofwarman1. None hosts a live Charlie repost.
+### Closed
+- 49 IDs in the related lists of the deleted candidates: 32 dead, 17 live, no Charlie copies.
+
 ## Round 7 (2026-12-01)
 ### Candidates (playable)
 - **Boltok Headshot Montage (Comedy tage) `yXyltR-CDIE`** (104 s, deleted, not in decache) → **`QN0kcVF369Y`** "MoistCr1tikal headshot only funtage gears of war? (Penguinz0)", 103 s, LIVE, channel "Lost cr1tikal videos". Runtime is off by 1 s and the description fits. Not frame-verified: no reference frames exist (deleted-video thumbnails are gone). Needs a human to watch for Boltok-only headshots.
