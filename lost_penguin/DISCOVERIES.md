@@ -1,5 +1,12 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 12 (2026-12-01)
+### Closed
+- Searching YouTube for Charlie's exact description text found no renamed reposts.
+- Common Crawl 2013–2017: 0 captures of any lost watch page.
+### Untested lead (blocked)
+- Charlie's own streams where he reacts to old Gears footage could show lost montages from his own files: `HJ5V8HM1NzE` "Super Cool Gears Montage From 2007", `tQGjeCmAAA4` "This Game Changed My Life", `RyPBXhKMsIE`, `ITBQVJz2ZIc`. Checking them needs yt-dlp (metadata/subtitles), which the session's permission classifier blocks.
+
 ## Round 11 (2026-12-01): 8th sniper montage, Veoh copy archived in 2024
 ### CLOSED (user checked the JSON)
 - The Veoh entry was an **external pointer** to YouTube `W5wdGKJLZRY` created by the `veohRSS` auto-indexer (989,884 videos). `src` is empty, so there was never a Veoh-hosted file. The Veoh Queue G ask is moot. Gained: original description "All off host No dots No set ups All ranked", tags, 282 s confirmed.
