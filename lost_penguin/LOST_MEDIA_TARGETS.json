@@ -497,8 +497,18 @@
   "title": "Cr1TiKaL's Gears of War Boltok Headshot Montage (Comedy tage)",
   "youtube_id": "yXyltR-CDIE",
   "duration_s": 104,
-  "status": "lost",
+  "status": "unverified_candidate",
   "oembed_2026_12_01": "DEAD",
-  "note": "NEW TARGET: not in decache index. Found in related list of the 2012 Hammerburst minitage page (IA penguinz0-html-files). No repost found yet."
+  "note": "NEW TARGET: not in decache index. Found in related list of the 2012 Hammerburst minitage page (IA penguinz0-html-files). No repost found yet.",
+  "candidate_reuploads": [
+   {
+    "youtube_id": "QN0kcVF369Y",
+    "channel": "Lost cr1tikal videos",
+    "duration_s": 103,
+    "status": "LIVE 2026-12-01",
+    "title": "MoistCr1tikal headshot only funtage  gears of war? (Penguinz0)",
+    "why": "runtime 103s vs original 104s (-1s); title describes a headshot-only comedy/fun montage, which is what 'Boltok Headshot Montage (Comedy tage)' is; uploader didn't know the original title. Not frame-verified: the original's thumbnails are gone (i.ytimg serves the 1097-byte placeholder)."
+   }
+  ]
  }
 ]

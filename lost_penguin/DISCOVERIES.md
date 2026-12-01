@@ -1,5 +1,13 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 7 (2026-12-01)
+### Candidates (playable)
+- **Boltok Headshot Montage (Comedy tage) `yXyltR-CDIE`** (104 s, deleted, not in decache) → **`QN0kcVF369Y`** "MoistCr1tikal headshot only funtage gears of war? (Penguinz0)", 103 s, LIVE, channel "Lost cr1tikal videos". Runtime is off by 1 s and the description fits. Not frame-verified: no reference frames exist (deleted-video thumbnails are gone). Needs a human to watch for Boltok-only headshots.
+### Distribution / scene
+- `R1UM5wD8_Jo` **"Artiic vs Cr1TiKaL"** (akatsuki0092 = ArTiiC's own channel, ~2008), LIVE: original third-party footage of Charlie playing a Gears melee 1v1.
+- ~25 live 2007–2008 "Top N Gears snipers" tracker videos found (list in yt_search_scene_and_trackers.txt). Those labeled "With Footage" (gearssnipercritic101 `mBsNvtzC-BE`, `fI4v6AhLqgE`) could hold Charlie clips.
+- Community channels doing the same hunt: Cr1TiKal Archive (new video `z-IsREE3__M` "2 Lost Penguinz0 Videos Have Been Found"), Lost cr1tikal videos, PiratingSelfExpression, Minochi, Nobody37.
+
 ## Round 6 (2026-12-01): non-English and foreign platforms
 ### Closed
 - Web search in Chinese, Japanese, Russian, Spanish, Portuguese, German and French: no Charlie Gears footage anywhere outside the English tracker sites.
