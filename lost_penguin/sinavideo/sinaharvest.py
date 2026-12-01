@@ -1,11 +1,12 @@
-import sys,os,json,gzip,subprocess,zstandard,concurrent.futures as cf
+import sys,os,json,gzip,subprocess,time,zstandard,concurrent.futures as cf
 it=sys.argv[1]; out=sys.argv[2]
 if os.path.exists(out): sys.exit()
 def get(url,rng=None):
-  for t in range(4):
+  for t in range(6):
     a=['curl','-sfL','-m','120']+(['-r',rng] if rng else [])+[url]
     r=subprocess.run(a,capture_output=True)
     if r.returncode==0 and r.stdout: return r.stdout
+    time.sleep(3*(t+1))
   return None
 cdx=get(f'https://archive.org/download/{it}/{it}.cdx.gz')
 if not cdx: print('ERR',it,file=sys.stderr); sys.exit()
@@ -22,6 +23,6 @@ def one(r):
     i=t.find('\r\n\r\n'); i=t.find('\r\n\r\n',i+4); d=json.loads(t[i+4:])['data']
     if isinstance(d,dict): return '\t'.join(str(d.get(k,'')).replace('\t',' ').replace('\n',' ') for k in ('video_id','length','create_time','title','description'))[:600]
   except Exception: return None
-with cf.ThreadPoolExecutor(6) as ex: res=[x for x in ex.map(one,recs) if x]
+with cf.ThreadPoolExecutor(4) as ex: res=[x for x in ex.map(one,recs) if x]
 open(out+'.tmp','w').write('\n'.join(res)+'\n'); os.rename(out+'.tmp',out)
-print('OK',it,len(recs),len(res),file=sys.stderr)
+print('OK',it,len(recs),len(res),file=sys.stderr,flush=True)
