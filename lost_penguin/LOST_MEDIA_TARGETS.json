@@ -53,10 +53,11 @@
     "channel": "maddogo12345",
     "uploaded": "2008-06-08",
     "duration_s": 233,
-    "status": "unknown (oEmbed blocked)",
+    "status": "deleted (oEmbed 2026-12-01)",
     "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
    }
-  ]
+  ],
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 56,
@@ -80,7 +81,7 @@
     "uploaded": "2008-05-17",
     "duration_s": 248,
     "views": 2132,
-    "status": "deleted",
+    "status": "deleted (oEmbed 2026-12-01)",
     "why": "repost channel; 6s shorter than original; YouTube listed it as related to Charlie 6th montage"
    },
    {
@@ -88,7 +89,7 @@
     "channel": "BAMFtg",
     "uploaded": "2008-04-28",
     "duration_s": 248,
-    "status": "unknown (oEmbed blocked)",
+    "status": "CLOSED: live, \"Gears of War Glitches: Air Walking under Mansion\" (not a montage)",
     "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
    },
    {
@@ -96,7 +97,7 @@
     "channel": "maddogo12345",
     "uploaded": "2008-05-23",
     "duration_s": 248,
-    "status": "unknown (oEmbed blocked)",
+    "status": "deleted (oEmbed 2026-12-01)",
     "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
    },
    {
@@ -104,7 +105,7 @@
     "channel": "maddogo12345",
     "uploaded": "2008-05-24",
     "duration_s": 244,
-    "status": "unknown (oEmbed blocked)",
+    "status": "deleted (oEmbed 2026-12-01)",
     "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
    },
    {
@@ -112,11 +113,19 @@
     "channel": "crackbabymilkbone89",
     "uploaded": "2008-06-19",
     "duration_s": 257,
-    "status": "unknown (oEmbed blocked)",
+    "status": "deleted (oEmbed 2026-12-01)",
     "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
    }
   ],
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD",
+  "upload_date": "2008-04-03",
+  "soundtrack_status": "verified (2012 watch page)",
+  "verified_metadata": {
+   "source": "archive.org item penguinz0-html-files, file 'Gears of War- Cr1TiKaL's 5th sniper montage.html' = Common Crawl capture of youtube.com/watch?v=OpUMGP5BGto, 2012-02-29",
+   "sha256": "08644cf8f3982b9c5c436755aa82ab43e03d3e4cad4af67f863286eecec1a3a3",
+   "facts": "live on 2012-02-29; uploaded Apr 3 2008 by penguinz0; 3,941 views; 19 likes/2 dislikes; 25 comments; desc: 'all off host no set ups no dot 80-90 percent ranked; songs: nonpoint- bullet with a name / from autumn to ashes- miligram smile'"
+  }
  },
  {
   "row": 59,
@@ -135,7 +144,7 @@
     "uploaded": "2008-05-29",
     "duration_s": 450,
     "views": 774,
-    "status": "deleted",
+    "status": "deleted (oEmbed 2026-12-01)",
     "why": "repost channel; 4s shorter; inside 6th-montage upload window"
    },
    {
@@ -143,7 +152,7 @@
     "channel": "Gearsopedia",
     "uploaded": "2008-05-13",
     "duration_s": 439,
-    "status": "unknown (oEmbed blocked)",
+    "status": "deleted (oEmbed 2026-12-01)",
     "why": "runtime -15s, repost channel"
    },
    {
@@ -151,11 +160,12 @@
     "channel": "Gearsopedia",
     "uploaded": "2008-05-14",
     "duration_s": 440,
-    "status": "unknown (oEmbed blocked)",
+    "status": "CLOSED: live, title \"Phatpea :: 4th Gears of War Montage\" (not Charlie)",
     "why": "runtime -14s, repost channel"
    }
   ],
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 60,
@@ -171,7 +181,8 @@
    "uploaded": "2008-06-25",
    "views": 264
   },
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 62,
@@ -190,7 +201,7 @@
     "channel": "maddogo12345",
     "uploaded": "2008-04-17",
     "duration_s": 222,
-    "status": "unknown (oEmbed blocked)",
+    "status": "deleted (oEmbed 2026-12-01)",
     "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
    },
    {
@@ -198,10 +209,11 @@
     "channel": "crackbabymilkbone89",
     "uploaded": "2008-06-04",
     "duration_s": 220,
-    "status": "unknown (oEmbed blocked)",
+    "status": "deleted (oEmbed 2026-12-01)",
     "why": "runtime-only match from a channel whose related lists hit Charlie IDs; weak"
    }
-  ]
+  ],
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 66,
@@ -230,7 +242,8 @@
   ],
   "status": "lost",
   "youtube_id": "KYL6cltoiMg",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 71,
@@ -244,7 +257,8 @@
   "youtube_id": "W5wdGKJLZRY",
   "veoh_id": "v16152360p4FJZB4Q",
   "veoh_upload_est": "2008-10-05/06",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 72,
@@ -257,7 +271,8 @@
   "status": "lost",
   "youtube_id": "13mtpIO6VDo",
   "id_match_score": 1.0,
-  "id_source": "decache video_data.txt (manual)"
+  "id_source": "decache video_data.txt (manual)",
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 73,
@@ -269,7 +284,8 @@
   ],
   "status": "lost",
   "youtube_id": "ik8mPmIbVl0",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 75,
@@ -281,7 +297,8 @@
   ],
   "status": "lost",
   "youtube_id": "yxEFKOU4Jk0",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 76,
@@ -306,7 +323,8 @@
   ],
   "status": "lost",
   "youtube_id": "_Cz2ScDhDzs",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 80,
@@ -318,7 +336,8 @@
   ],
   "status": "lost",
   "youtube_id": "0RsJ52tB3xU",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 82,
@@ -330,7 +349,8 @@
   ],
   "status": "lost",
   "youtube_id": "MouA9oOEsSc",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 86,
@@ -342,7 +362,8 @@
   ],
   "status": "lost",
   "youtube_id": "23uDaZNRA3A",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 87,
@@ -354,7 +375,8 @@
   ],
   "status": "lost",
   "youtube_id": "VEmRQNMa6Gw",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 88,
@@ -366,7 +388,8 @@
   ],
   "status": "lost",
   "youtube_id": "5Agr3TZ0Yh8",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 89,
@@ -378,7 +401,8 @@
   ],
   "status": "lost",
   "youtube_id": "Eeuz2X1C4pk",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 90,
@@ -390,7 +414,8 @@
   ],
   "status": "lost",
   "youtube_id": "_0FLX0J5UCk",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 91,
@@ -402,7 +427,8 @@
   ],
   "status": "lost",
   "youtube_id": "-qH00flO5o4",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 92,
@@ -414,7 +440,8 @@
   ],
   "status": "lost",
   "youtube_id": "2bOGtuv0JF4",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
  },
  {
   "row": 93,
@@ -426,6 +453,15 @@
   ],
   "status": "lost",
   "youtube_id": "B55v56tiyK8",
-  "id_match_score": 1.0
+  "id_match_score": 1.0,
+  "oembed_2026_12_01": "DEAD"
+ },
+ {
+  "row": null,
+  "title": "Cr1TiKaLs multisnipe kill minitage{100 percent ranked}",
+  "youtube_id": "daS6-JCKnns",
+  "duration_s": 268,
+  "status": "unidentified_possible",
+  "note": "decache line 343, sits between Gears rows; game not confirmed"
  }
 ]

@@ -1,5 +1,19 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 5 (2026-12-01, full network)
+### Dates/metadata (VERIFIED)
+- **5th sniper montage `OpUMGP5BGto`** was still live on **2012-02-29**. Source: Common Crawl watch page preserved in IA item `penguinz0-html-files` (sha256 in LOST_MEDIA_TARGETS). Uploaded Apr 3 2008, 3,941 views, soundtrack Nonpoint "Bullet with a Name" + From Autumn to Ashes "Milligram Smile" (ChatGPT claim now verified). It was deleted after Feb 2012, so 2012–2015 mirrors are possible.
+- IA `penguinz0-html-files` holds 20 such 2012 pages (incl. GoW2 Time Bomb, Hammerburst minitage, Horde, 1st/3rd GoW2 montages, Double Torque Bow, Teamwork Fail, GoW2 ending, 2009 channel page).
+### Distribution network (Queue C/D)
+- Gearsopedia reposted Charlie under the title style **"Cr1TiKaL :: …"**. Still LIVE: `u8FRzp6S61o` GoW2 time bomb, `9of_Z_7W--k` 2nd Ricochet Torque, `9Sl9TEXnSJc` Torque Bow Ricochet, `vLFdELKUl18` GoW2 Minitage. Second-hop mirrors: GameZoneGenaration `eBNdWsj0L5I`, get4control `mRQK_1jjSC8`. Sister channel **Shockopedia** (BioShock 2) uses the same style.
+- So the deleted Gearsopedia `aF46tjwQuPA` was most likely titled "Cr1TiKaL :: 5th … Sniper Montage" (unproven).
+### Candidates
+- New lost target found missing from our file: **`13mtpIO6VDo` Cr1TiKaL's 1st GoW montage {all ranked}** (253 s). Runtime-compatible with aF46tjwQuPA too, but aF46 was "related" to the 6th montage.
+- To check: Cr1TiKal Archive compilations `yf9GxQuakbI` ("Almost 6 Hours Of Deleted Penguinz0 Videos"), `Jar7C33QD8Q` ("Comeback Gears of War Montage"), `k72KlDT73FQ` ("EPIC Gears of War 2 Montage"), and Critikal Chronicles `aO0Z-CNCvpQ` ("Montages Saga", 39 min).
+### Closed
+- `hsvmyBXDRyY` = Phatpea's montage; `aXKCWYJNv6U` = glitch video. 9 live Gearsopedia uploads are other players.
+- Every lost Gears target ID and the deleted candidates have no 2008 Wayback capture of the watch page.
+
 ## Round 4 (2026-12-01)
 ### Candidates (weak: runtime-only, titles unknown)
 One-hop sweep of the 11 channels whose related lists point at Charlie videos (261 uploads, `sfu_one_hop.txt`):
