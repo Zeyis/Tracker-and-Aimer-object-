@@ -53,3 +53,7 @@ http://web.archive.org/web/20230521221248/http://www.igcent.com/videos-92/mediai
 http://web.archive.org/web/20230521221244/http://www.igcent.com/videos-92/mediaitem/9431.html
 - 9432: www.igcent.com/videos-92/mediaitem/9432.html
 http://web.archive.org/web/20260601235147/http://www.igcent.com/videos-92/mediaitem/9432.html
+
+## Page content pasted by the user (2026-12-02)
+"Cr1TiKaL's Unreal Tournament 3 Sniper Montage(all headshots)" (record number not given). Created by **igcompany** on 19 November 2011, 610 views. Category: Gameplay. Description: "this was all ranked and all off host". Tags: unreal tournament three Sniper montage Cr1TiKaL Gears of war halo longshot zoomer blindfire headshot All ranked call duty trailer. Footer: "Copyright © 2023 igcompany".
+→ IGCent's operator imported Charlie's uploads in Nov 2011, while they were live, along with his original descriptions and tags. That's metadata, not evidence of stored video files.
