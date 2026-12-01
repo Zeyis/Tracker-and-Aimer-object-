@@ -622,10 +622,10 @@
  },
  {
   "row": null,
-  "title": "Avoiding Danger By Flying (GoW2 clip submitted by Cr1TiKaL to Vysteriuh)",
-  "youtube_id": null,
+  "title": "Gears of War 2- Avoiding Danger by Flying",
+  "youtube_id": "aewDkL0Bn_o",
   "duration_s": 52,
-  "status": "unidentified_possible",
+  "status": "live_original",
   "candidate_reuploads": [
    {
     "youtube_id": "wXeQq9Wl3Ug",
@@ -633,8 +633,16 @@
     "duration_s": 52,
     "status": "LIVE 2026-12-01",
     "why": "desc 'Submitted by Cr1TiKaL.'"
+   },
+   {
+    "youtube_id": "GcPJoGQBqHU",
+    "channel": "MaskedWindy",
+    "duration_s": 52,
+    "status": "LIVE 2026-12-02",
+    "why": "repost of penguinz0 original"
    }
   ],
-  "note": "Not in decache; may never have been on penguinz0."
+  "note": "NOT LOST: still live on penguinz0 (YouTube search 2026-12-02, 0:52; desc \"I got stunned by the smoke...\"). Found via TheTVDB penguinz0 S2009E02. Vysteriuh wXeQq9Wl3Ug and MaskedWindy GcPJoGQBqHU are reposts.",
+  "uploaded": "2009-02-02"
  }
 ]

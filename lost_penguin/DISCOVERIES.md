@@ -1,5 +1,13 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 17 (2026-12-02): foreign/niche sweep, TheTVDB, GameFront
+- **"Avoiding Danger by Flying" is not lost**: it is live on penguinz0 as `aewDkL0Bn_o` (0:52, uploaded 2009-02-02). Found via TheTVDB's penguinz0 episode list (S2009E02, created 2021). Vysteriuh `wXeQq9Wl3Ug` and MaskedWindy `GcPJoGQBqHU` are reposts.
+- TheTVDB and IMDb only list videos that are still live (2007: 7, 2008: 3, 2009: 5), so they don't help with the lost ones.
+- Ustream `rebar-victimo`: no Wayback capture (5 URL forms), no IA item, no web mention.
+- Native-script searches (zh-Hans 战争机器 狙击 集锦 / TGBUS / A9VG; zh-Hant 戰爭機器 狙擊 集錦 / 巴哈姆特; ja ギアーズオブウォー スナイパー 神プレイ集; ko 기어스 오브 워 스나이퍼 매드무비; ru снайпер монтаж; pt/es/pl), plus site-restricted my.mail.ru/pandora.tv/ok.ru/rutube/tudou/youku/nicovideo/fc2/daum/mgoon/cda/coub: nothing about Charlie's Gears videos.
+- Wayback for other YouTube URL forms of all 23 missing IDs (`wayback-fakeurl.archive.org/yt/`, `/v/`, `/embed/`, `youtu.be`, thumbnails, `get_video_info`, feature= variants): no video captures. The only hits are `/embed/` and `/v/` pages saved in 2021–2026, after the videos were deleted.
+- GameFront (FileFront's successor, where Gearsopedia submissions were hosted): the ArchiveTeam items are restricted (Queue G). The 2,084 public `ds_gamefront_*` mirrors in `warczone` have readable CDX indexes, and a filename scan of them is running.
+
 ## Round 16 (2026-12-01): Gearsopedia's sister channel is VYSTERIUH
 - Found through the Common Crawl 2012 index (Gearsopedia channel page 2012-01-29), which led to the Gearsopedia blog (`gearsopediainfo.blogspot.com`, 16 posts). The 2009-11-08 post says Vysteriuh is their channel "for posting funny console gaming videos … every other video can't be from Doom or Cr1tikal".
 - Vysteriuh (75 uploads, all live) has **`KF4I5oqu_4A` "Cr1TiKaLs Boltok Headshot Funtage" (106 s)**, a second independent copy of the lost Boltok comedy-tage (104 s), so that recovery is confirmed. It also has `wXeQq9Wl3Ug` "Avoiding Danger By Flying" (52 s, "Submitted by Cr1TiKaL"), which is on no list.
