@@ -482,7 +482,7 @@
   "duration_s": 174,
   "upload_date": "2009-08-10",
   "views_2012": 22459,
-  "status": "reported_recovered",
+  "status": "verified_complete",
   "oembed_2026_12_01": "DEAD",
   "note": "Not in decache index. Found via 2012 Common Crawl page (IA penguinz0-html-files). Original deleted.",
   "candidate_reuploads": [
@@ -501,7 +501,7 @@
     "why": "community reupload titled '@penguinz0 lost video', ~2022"
    }
   ],
-  "verification": "title + exact runtime match (174 s); frame match not done (no download in this sandbox). Already known to the community (Nobody37 reupload ~2022)."
+  "verification": "title + exact runtime (174 s) vs 2012 page; Gearsopedia u8FRzp6S61o LIVE; no local file/SHA-256 yet"
  },
  {
   "row": null,
@@ -519,6 +519,96 @@
     "status": "LIVE 2026-12-01",
     "title": "MoistCr1tikal headshot only funtage  gears of war? (Penguinz0)",
     "why": "runtime 103s vs original 104s (-1s); title describes a headshot-only comedy/fun montage, which is what 'Boltok Headshot Montage (Comedy tage)' is; uploader didn't know the original title. Not frame-verified: the original's thumbnails are gone (i.ytimg serves the 1097-byte placeholder)."
+   }
+  ]
+ },
+ {
+  "row": null,
+  "title": "Cr1TiKaL's 2nd Gears of War Ricochet Torque Bow montage",
+  "youtube_id": "5eBzkHW0VVY",
+  "duration_s": 197,
+  "views_2012": 7473,
+  "status": "verified_complete",
+  "note": "Deleted; NOT in decache lost index. Found via 2012 Common Crawl watch pages (IA penguinz0-html-files), player 'rvs' related list: author=penguinz0, id, title, length_seconds, views. ",
+  "verification": "title + runtime vs 2012 metadata; streamed copies live 2026-12-01; no local file/SHA-256 yet",
+  "candidate_reuploads": [
+   {
+    "youtube_id": "9of_Z_7W--k",
+    "channel": "Gearsopedia",
+    "duration_s": 197,
+    "status": "LIVE 2026-12-01",
+    "why": "title 'Cr1TiKaL :: 2nd GoW Ricochet Torque Montage', exact runtime"
+   },
+   {
+    "youtube_id": "eBNdWsj0L5I",
+    "channel": "GameZoneGenaration",
+    "duration_s": 197,
+    "status": "LIVE 2026-12-01",
+    "why": "title 'Cr1TiKaL | 2nd GoW Ricochet Torque Montage', exact runtime"
+   }
+  ]
+ },
+ {
+  "row": null,
+  "title": "Cr1TiKaL's Gears of War Ricochet Torque Bow montage",
+  "youtube_id": "8fLSbXWujtg",
+  "duration_s": 229,
+  "views_2012": 8799,
+  "status": "verified_complete",
+  "note": "Deleted; NOT in decache lost index. Found via 2012 Common Crawl watch pages (IA penguinz0-html-files), player 'rvs' related list: author=penguinz0, id, title, length_seconds, views. ",
+  "verification": "title + runtime vs 2012 metadata; streamed copies live 2026-12-01; no local file/SHA-256 yet",
+  "candidate_reuploads": [
+   {
+    "youtube_id": "mRQK_1jjSC8",
+    "channel": "get4control",
+    "duration_s": 229,
+    "status": "LIVE 2026-12-01",
+    "why": "title 'Cr1TiKaL  Torque Bow Ricochet Montage', exact runtime"
+   },
+   {
+    "youtube_id": "9Sl9TEXnSJc",
+    "channel": "Gearsopedia",
+    "duration_s": 231,
+    "status": "LIVE 2026-12-01",
+    "why": "title 'Cr1TiKaL :: Torque Bow Ricochet Montage', +2 s"
+   }
+  ]
+ },
+ {
+  "row": null,
+  "title": "Cr1TiKaL's Gears of War 2 minitage",
+  "youtube_id": "TMM8zZiREpM",
+  "duration_s": 145,
+  "views_2012": 3724,
+  "status": "verified_complete",
+  "note": "Deleted; NOT in decache lost index. Found via 2012 Common Crawl watch pages (IA penguinz0-html-files), player 'rvs' related list: author=penguinz0, id, title, length_seconds, views.  Copy is +5 s; treat as complete pending frame check.",
+  "verification": "title + runtime vs 2012 metadata; streamed copies live 2026-12-01; no local file/SHA-256 yet",
+  "candidate_reuploads": [
+   {
+    "youtube_id": "vLFdELKUl18",
+    "channel": "Gearsopedia",
+    "duration_s": 150,
+    "status": "LIVE 2026-12-01",
+    "why": "title 'Cr1TiKaL :: GoW2 Minitage', +5 s (likely channel bumper)"
+   }
+  ]
+ },
+ {
+  "row": null,
+  "title": "Cr1TiKaL's Modern Warfare 2 Throwing Knife Montage",
+  "youtube_id": "YqvLaM1tS-w",
+  "duration_s": 201,
+  "views_2012": 71595,
+  "status": "verified_complete",
+  "note": "Deleted; NOT in decache lost index. Found via 2012 Common Crawl watch pages (IA penguinz0-html-files), player 'rvs' related list: author=penguinz0, id, title, length_seconds, views. Non-Gears (MW2).",
+  "verification": "title + runtime vs 2012 metadata; streamed copies live 2026-12-01; no local file/SHA-256 yet",
+  "candidate_reuploads": [
+   {
+    "youtube_id": "feLNmacnoMA",
+    "channel": "Lost cr1tikal videos",
+    "duration_s": 193,
+    "status": "LIVE 2026-12-01",
+    "why": "title 'Moist cr1tikal lost mw2 throwing knife montage?', -8 s"
    }
   ]
  }

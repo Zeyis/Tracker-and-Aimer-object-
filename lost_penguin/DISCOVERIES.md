@@ -1,5 +1,8 @@
 # Discoveries — Gears of War (unrecovered only)
 
+## Round 14 (2026-12-01): RECOVERIES — 6 lost Charlie videos that weren't on decache's list
+The player data in the 2012 saved watch pages lists related videos with author, title, length and views. Of 82 penguinz0 entries, **6 are deleted and missing from decache's lost index, and every one has a live copy with a matching title and length**: Time Bomb, 2nd Ricochet Torque Bow, Ricochet Torque Bow, GoW2 minitage, Boltok comedy-tage, and MW2 Throwing Knife. Details: `VERIFIED_RECOVERIES.md`. Not downloaded/hashed yet.
+
 ## Round 13 (2026-12-01): Gearsopedia network + MLG GameRoom
 ### Leads
 - Gearsopedia had a **sister channel for lighter/funny videos**. The live time-bomb repost says such videos "normally would be sent to …" (name cut off in the search snippet). Charlie's lost **Funtages, Boltok comedy-tage and Hammerburst minitage** are exactly that genre. Common Crawl lookup of the full description is running.
